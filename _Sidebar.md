@@ -1,8 +1,8 @@
 ### **Navigation**  
 - [[Home]]  
 - **Design**  
-  - [[Game Design Document (EN)]]  
-  - [[Game Design Document (ES)]]  
+  - [[Game Design Document en]]  
+  - [[Game Design Document es]]  
   - [[Design Process]]  
 - **Gameplay**  
   - [[Gameplay Mechanics]]  
