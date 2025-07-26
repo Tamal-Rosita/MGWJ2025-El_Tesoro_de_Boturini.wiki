@@ -1,1 +1,15 @@
-Welcome to the MGWJ-2025 wiki!
+# Welcome to *El Tesoro de Boturini* Wiki  
+![Game Banner](https://via.placeholder.com/800x200)  
+
+**A Game Boy adventure about document heritage preservation**  
+- 🌎 **Languages**: [English](/GDD-en) | [Español](/GDD-es)  
+- 🛠️ **Tools**: GB Studio, Aseprite  
+- 📜 **License**: CC0 (Public Domain)  
+
+## Explore the Wiki  
+| [📄 Design Docs](#) | [🎮 Gameplay](#) | [💻 Development](#) | [📚 Resources](#) |  
+|--------------------|------------------|---------------------|-------------------|  
+
+**Quick Links**:  
+- [Play on itch.io](https://aestial.itch.io/mgwj-2025)  
+- [GitHub Repository](https://github.com/Aestial/MGWJ-2025)  
