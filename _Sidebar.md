@@ -3,8 +3,8 @@
 - **Design**  
   - [[Game Design Document en]]
   - [[Game Design Document es]]
-  - [[Guion Preliminar]]
   - [[Guion]]
+  - [[Guion Preliminar]]
 <!---  - [[Design Process]]
 - **Gameplay**  
   - [[Gameplay Mechanics]]  
