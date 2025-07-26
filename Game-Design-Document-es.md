@@ -126,8 +126,8 @@ Todo el código, arte y documentación serán públicos, utilizando herramientas
 - **Amenazas del Archivo** (antagonistas)
 
 ### 🖋️ Guion
-
-*\[Incluir aquí el guión adaptado del PDF de Sebastián, con estructura clara de actos.\]*
+* [Guion preliminar (PDF)](https://github.com/Aestial/MGWJ-2025_El-Tesoro-de-Boturini/wiki/Guion-Preliminar).
+* [Guion detallado por escenas y actores](https://github.com/Aestial/MGWJ-2025_El-Tesoro-de-Boturini/wiki/Guion).
 
 ---
 
