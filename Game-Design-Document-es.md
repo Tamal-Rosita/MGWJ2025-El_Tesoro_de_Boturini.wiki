@@ -3,6 +3,8 @@
 **"El Tesoro de Boturini"**  
 *Un juego de aventura para Game Boy sobre conservación del patrimonio documental*
 
+<img src="https://github.com/Aestial/MGWJ-2025/blob/main/gameplay.gif" width="320" height="288">
+
 ---
 
 ## 📌 Metadatos del Proyecto
