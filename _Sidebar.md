@@ -12,5 +12,5 @@
   - [[Building with GB Studio]]  
 - **Resources**  
   - [[Assets and Tools]]    -->
-- **Community**  
-  - [[How to Contribute]]  
+- **Contribution**  
+  - [[Como Contribuir]]  
