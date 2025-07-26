@@ -1,0 +1,14 @@
+### **Navigation**  
+- [[Home]]  
+- **Design**  
+  - [[Game Design Document (EN)]]  
+  - [[Game Design Document (ES)]]  
+  - [[Design Process]]  
+- **Gameplay**  
+  - [[Gameplay Mechanics]]  
+- **Development**  
+  - [[Building with GB Studio]]  
+- **Resources**  
+  - [[Assets and Tools]]  
+- **Community**  
+  - [[How to Contribute]]  
