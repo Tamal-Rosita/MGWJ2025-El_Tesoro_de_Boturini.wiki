@@ -21,7 +21,10 @@ Todos los niveles de habilidad son bienvenidos. Este es un proyecto de **código
 🌟 **Primeros pasos**:  
 Consulta nuestro [README](https://github.com/Aestial/MGWJ-2025#readme) para configurar el entorno de desarrollo.
 
-[English]
+
+***
+
+#### [English]
 # How to Contribute 
 ### 🐛 Reporting Bugs  
 Use the [Issues tab](https://github.com/Aestial/MGWJ-2025/issues).  
