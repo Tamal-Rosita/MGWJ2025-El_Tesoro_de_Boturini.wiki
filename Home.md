@@ -2,7 +2,7 @@
 ![Game Banner](https://via.placeholder.com/800x200)  
 
 **A Game Boy adventure about document heritage preservation**  
-- 🌎 **Languages**: [English](https://github.com/Aestial/MGWJ-2025/wiki/Game-Design-Document-%28EN%29) | [Español](https://github.com/Aestial/MGWJ-2025/wiki/Game-Design-Document-%28ES%29)  
+- 🌎 **Languages**: [English](https://github.com/Aestial/MGWJ-2025/wiki/Game-Design-Document-en) | [Español](https://github.com/Aestial/MGWJ-2025/wiki/Game-Design-Document-es)  
 - 🛠️ **Tools**: GB Studio, Aseprite  
 - 📜 **License**: CC0 (Public Domain)  
 
