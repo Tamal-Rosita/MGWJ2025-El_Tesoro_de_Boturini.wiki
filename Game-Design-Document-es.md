@@ -120,8 +120,8 @@ Todo el código, arte y documentación serán públicos, utilizando herramientas
 
 *Personajes notables:*
 
-- **Jammer** (Jugador)  
-- **Lorenzo Boturini** (NPC guía)  
+- **Dani** (Jugador)  
+- **Sam** (NPC guía)  
 - **Restauradores** (aliados)  
 - **Amenazas del Archivo** (antagonistas)
 
